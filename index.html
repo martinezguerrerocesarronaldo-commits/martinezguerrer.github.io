@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClimaApp</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="app">
+
+    <h1>🌤️ ClimaApp</h1>
+
+    <div class="buscador">
+        <input type="text" id="ciudad" placeholder="Ingresa una ciudad">
+        <button onclick="obtenerClima()">Buscar</button>
+    </div>
+
+    <div id="clima" class="card oculto">
+        <h2 id="nombreCiudad"></h2>
+        <img id="icono" src="" alt="icono">
+
+        <div class="temperatura" id="temp"></div>
+
+        <div class="datos">
+            <div>
+                <span>🤒 Sensación</span>
+                <p id="sensacion"></p>
+            </div>
+
+            <div>
+                <span>💧 Humedad</span>
+                <p id="humedad"></p>
+            </div>
+
+            <div>
+                <span>💨 Viento</span>
+                <p id="viento"></p>
+            </div>
+        </div>
+
+        <div id="mensaje" class="mensaje"></div>
+    </div>
+
+    <h3 id="tituloPronostico" class="oculto">📅 Próximos 5 días</h3>
+
+    <div id="pronostico" class="pronostico"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

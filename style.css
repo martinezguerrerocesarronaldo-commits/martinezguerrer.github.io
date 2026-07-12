@@ -1,0 +1,118 @@
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    font-family:Arial;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#2193b0,#6dd5ed);
+    display:flex;
+    justify-content:center;
+    padding:20px;
+}
+
+.app{
+    width:100%;
+    max-width:420px;
+}
+
+h1{
+    text-align:center;
+    color:white;
+    margin-bottom:20px;
+}
+
+.buscador{
+    display:flex;
+    gap:10px;
+}
+
+input{
+    flex:1;
+    padding:14px;
+    border:none;
+    border-radius:15px;
+}
+
+button{
+    padding:14px 18px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+    background:white;
+    font-weight:bold;
+}
+
+.card{
+    margin-top:20px;
+    background:rgba(255,255,255,.2);
+    backdrop-filter:blur(10px);
+    padding:20px;
+    border-radius:25px;
+    color:white;
+    text-align:center;
+    animation:aparecer .5s ease;
+}
+
+#icono{
+    width:100px;
+    animation:flotar 3s infinite ease-in-out;
+}
+
+.temperatura{
+    font-size:50px;
+    font-weight:bold;
+}
+
+.datos{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    margin-top:20px;
+    gap:10px;
+}
+
+.datos div{
+    background:rgba(255,255,255,.15);
+    padding:10px;
+    border-radius:15px;
+}
+
+.mensaje{
+    margin-top:20px;
+    background:rgba(255,255,255,.15);
+    padding:15px;
+    border-radius:15px;
+}
+
+.pronostico{
+    display:grid;
+    gap:10px;
+    margin-top:15px;
+}
+
+.dia{
+    background:rgba(255,255,255,.2);
+    color:white;
+    padding:15px;
+    border-radius:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    animation:aparecer .5s ease;
+}
+
+.oculto{
+    display:none;
+}
+
+@keyframes flotar{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+}
+
+@keyframes aparecer{
+    from{opacity:0; transform:translateY(10px);}
+    to{opacity:1; transform:translateY(0);}
+}
